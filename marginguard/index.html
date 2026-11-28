@@ -100,6 +100,7 @@
           <li><a href="product.html#files"><b>Any file in</b><span>Spreadsheets, PDFs, scans and e-invoices. A file it can’t read is named.</span></a></li>
         </ul>
         <p class="mega-foot"><a href="product.html">How it works</a><a href="#film">The film, 2:22</a><a href="product.html#sample-files">Sample files</a></p>
+        <p class="mega-foot"><a href="vs-recovery-audit/">Compared with recovery audit</a><a href="vs-ap-software/">Compared with AP software</a><a href="recovery-calculator/">Recovery calculator</a></p>
       </div>
     </div>
   </div>
@@ -115,8 +116,9 @@
         <p class="kicker">Free supplier invoice scan · Early access</p>
         <h1 id="h1">Find the money your suppliers overbilled you.</h1>
         <p class="hero-sub">Free. In minutes. No account.</p>
-        <!-- The drop zone. It is a link to the free scan, which runs on MarginGuard's own site; this page can't hand
-             files across to it, so files dropped here are named, not read or sent, and the next step says what to do. -->
+        <!-- The drop zone. It is a link to the free scan, which runs on MarginGuard's own site. Files dropped here are handed
+             to that page in a new tab (home.js, section 11); this page never reads or uploads them. If the tab can't be
+             opened or doesn't answer, the next step says honestly what to do. -->
         <a class="drop" id="drop" data-launch="free-scan" href="https://app.tirthalkothari.com/#/free-scan" aria-describedby="drop-help">
           <svg class="drop-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 5h17l9 9v29H12z" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M29 5v9h9" fill="none" stroke="currentColor" stroke-width="2"/><path class="drop-ic-pen" d="M17 27l5 5 10-11" fill="none" stroke-width="2.6"/></svg>
           <span class="drop-h"><span class="drop-fine">Drop your supplier invoices and orders here</span><span class="drop-touch">Scan your supplier invoices and orders</span></span>
@@ -125,10 +127,10 @@
         </a>
         <p class="demo-entry" data-demo hidden><a class="btn-line" href="https://app.tirthalkothari.com/demo">Try the example: no sign-up</a><span>A fictional company’s records in the real app, read-only.</span></p>
         <div class="drop-next" id="drop-next" hidden>
-          <p class="drop-next-h" id="drop-files" role="status"></p>
+          <p class="drop-next-h" id="drop-files"></p>
           <p class="drop-skip" id="drop-skip" hidden></p>
-          <p>One more step. The scan runs on MarginGuard’s own page: open it and drop the same files there. This page doesn’t upload anything.</p>
-          <p class="drop-next-act"><a class="btn btn-big" data-launch="free-scan" href="https://app.tirthalkothari.com/#/free-scan">Open the free scan<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a><button type="button" class="rp-reset" id="drop-clear">Choose other files</button></p>
+          <p id="drop-say" role="status">One more step. The scan runs on MarginGuard’s own page: open it and drop the same files there. This page doesn’t upload anything.</p>
+          <p class="drop-next-act"><button type="button" class="btn btn-big" id="drop-send" hidden>Scan these files<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button><a class="btn btn-big" id="drop-open" data-launch="free-scan" href="https://app.tirthalkothari.com/#/free-scan">Open the free scan<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a><button type="button" class="rp-reset" id="drop-clear">Choose other files</button></p>
         </div>
         <ul class="trust" aria-label="About the free scan">
           <li>Checked in memory, never stored</li>
@@ -453,7 +455,7 @@
       </div>
       <nav class="foot-cols" aria-label="Footer">
         <div><h2 class="foot-h">Product</h2><ul><li><a href="product.html#find">Find overcharges</a></li><li><a href="product.html#pay-gate">Pay gate</a></li><li><a href="product.html#recovery">Recovery</a></li><li><a href="product.html#price-trends">Price trends</a></li><li><a href="product.html#suppliers">Suppliers</a></li><li><a href="product.html#freight">Freight</a></li><li><a href="product.html#accountants">Accountants</a></li><li><a href="product.html#files">Any file in</a></li></ul></div>
-        <div><h2 class="foot-h">Learn</h2><ul><li><a href="product.html">How it works</a></li><li><a href="#film">The film</a></li><li><a href="product.html#sample-files">Sample files</a></li><li><a href="whats-new.html">What’s new</a></li></ul></div>
+        <div><h2 class="foot-h">Learn</h2><ul><li><a href="product.html">How it works</a></li><li><a href="#film">The film</a></li><li><a href="product.html#sample-files">Sample files</a></li><li><a href="whats-new.html">What’s new</a></li><li><a href="vs-recovery-audit/">Compared with recovery audit</a></li><li><a href="vs-ap-software/">Compared with AP software</a></li><li><a href="recovery-calculator/">Recovery calculator</a></li></ul></div>
         <div><h2 class="foot-h">Company</h2><ul><li><a href="pricing.html">Pricing</a></li><li><a href="pricing.html#questions">Questions</a></li><li><a href="security.html">Security and data</a></li><li><a href="/">Tirthal Kothari</a></li></ul></div>
         <div><h2 class="foot-h">Contact</h2><ul><li><a href="#contact">Talk to the founder</a></li><li><a href="mailto:margingaurd@gmail.com">margingaurd@gmail.com</a></li><li><a data-launch href="https://app.tirthalkothari.com/">Sign in</a></li></ul></div>
       </nav>
