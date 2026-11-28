@@ -41,6 +41,8 @@
     return String(text).toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, ' ').trim().split(' ')
       .filter(function (w) { return w && STOP.indexOf(w) < 0; }).map(stem);
   };
+  /* answers marked demo (the example at /demo) only once home.js says the example is live */
+  D.answers = D.answers.filter(function (it) { return !it.demo || window.MG_DEMO_LIVE === true; });
   var byId = {}, N = D.answers.length, df = {};
   D.answers.forEach(function (it) {
     byId[it.id] = it;

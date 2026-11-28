@@ -9,6 +9,14 @@
 (function () {
   var root = document.documentElement, q = new URLSearchParams(location.search);
 
+  /* ---------- 0. the example. The read-only demo at app.tirthalkothari.com/demo (no sign-up) arrives with app 2.01.109.
+     Until then every way into it stays hidden: elements marked data-demo keep their hidden attribute, and Ask
+     MarginGuard leaves out answers marked demo (ask.js reads window.MG_DEMO_LIVE). Set DEMO_LIVE to true when 109 is
+     installed; it is the only switch. ---------- */
+  var DEMO_LIVE = false;
+  window.MG_DEMO_LIVE = DEMO_LIVE;
+  if (DEMO_LIVE) [].forEach.call(document.querySelectorAll('[data-demo]'), function (el) { el.hidden = false; });
+
   /* ---------- 1. the marks ---------- */
   try {
     var seqs = [].slice.call(document.querySelectorAll('[data-seq]'));

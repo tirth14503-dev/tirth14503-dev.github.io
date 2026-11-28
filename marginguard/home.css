@@ -1670,3 +1670,12 @@ html.ask-open{overflow:hidden}
   .scan-bar{transition:transform .3s var(--ease),visibility 0s linear 0s}
   .scan-bar.off{transition:transform .3s var(--ease),visibility 0s linear .3s}
 }
+
+/* the example (release-demo): a quiet second door beside the drop zone and the closing calls; hidden until home.js
+   switches it on (DEMO_LIVE) */
+.demo-entry{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;max-width:640px;margin:14px 0 0;font-family:var(--sans);font-size:14.5px;line-height:1.4;color:var(--ink2)}
+.demo-entry[hidden]{display:none}
+.closing .demo-entry{justify-content:center;margin:18px auto 0}
+.btn-line{display:inline-flex;align-items:center;gap:8px;padding:11px 16px 12px;border:1.5px solid var(--deep);background:var(--paper);color:var(--deep);font:600 15.5px/1 var(--sans);text-decoration:none}
+.btn-line:hover{background:var(--margin)}
+.btn-line:focus-visible{outline:2px solid var(--pen);outline-offset:3px}
