@@ -13,7 +13,7 @@
      Until then every way into it stays hidden: elements marked data-demo keep their hidden attribute, and Ask
      MarginGuard leaves out answers marked demo (ask.js reads window.MG_DEMO_LIVE). Set DEMO_LIVE to true when 109 is
      installed; it is the only switch. ---------- */
-  var DEMO_LIVE = false;
+  var DEMO_LIVE = true;   /* on since 2.01.109 went live (28 Nov 2026) */
   window.MG_DEMO_LIVE = DEMO_LIVE;
   if (DEMO_LIVE) [].forEach.call(document.querySelectorAll('[data-demo]'), function (el) { el.hidden = false; });
 
