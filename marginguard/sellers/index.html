@@ -34,7 +34,7 @@
   <link rel="preload" href="../fonts/besley-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../fonts/castoro-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../home.css?v=8">
+  <link rel="stylesheet" href="../home.css?v=12">
   <script>
   /* Before the first paint: note that scripts run, and switch the motion on only where it is wanted.
      Add ?motion=off to the address to see the still page. If home.js never starts, the motion is switched off again. */
@@ -45,7 +45,7 @@
   })();
   </script>
   <script src="../launch.js?v=4" defer></script>
-  <script src="../home.js?v=7" defer></script>
+  <script src="../home.js?v=10" defer></script>
   <script src="../ask-sellers.js?v=1" defer></script>
   <script src="../ask.js?v=1" defer></script>
 </head>
@@ -299,8 +299,31 @@
       <li data-rise><b>Claims answered with evidence</b>A MarginGuard claim letter is read and checked against your records. Your reply keeps its <code>[MG-XXXXXX]</code> reference and the email thread, so it lands on the right claim.</li>
       <li data-rise><b>Credit notes the buyer can match</b>Credit notes come out as standard electronic files that MarginGuard reads without errors.</li>
       <li data-rise><b>Clean invoices</b>Electronic invoices in the UBL 2.1 and PEPPOL layout, which MarginGuard reads directly.</li>
+      <li data-rise><b>Straight from the claim email</b>A MarginGuard claim email links here. Sign in, or create a free account, and you go straight to that claim on your Claims desk. Nothing about the claim is shown before you sign in.</li>
+      <li data-rise><b>A line that says you checked</b>Invoice and credit-note PDFs carry one small line at the foot: “Checked before sending with MarginGuard for Sellers”. It’s plain text with no tracking, the electronic invoice is left as it is, and an owner or admin can turn it off under Company &amp; people.</li>
+      <li data-rise><b>Coming soon: link with your customer</b>When a customer also uses MarginGuard, you’ll be able to link the two accounts and pass claims, replies and credit notes straight between them. It isn’t switched on yet.</li>
     </ul>
     <p class="with-note" data-rise>Two separate products, with separate accounts and separate data. Neither can see into the other, and your customers don’t need MarginGuard. <a href="../">Buying from suppliers? MarginGuard for buyers</a></p>
+  </div>
+</section>
+
+<!-- ================= what's new for Sellers: newest first ================= -->
+<section class="band ruled" id="new" aria-labelledby="h-new">
+  <div class="wrap">
+    <header class="band-head" data-rise>
+      <p class="kicker">What’s new</p>
+      <h2 id="h-new">What’s new for Sellers</h2>
+    </header>
+    <div class="grid ruled" data-rise>
+      <ol class="change-list">
+        <li><small>28 Nov · Look and feel</small><div><h3>A new look</h3><p>White and oxblood, the same as MarginGuard, in light and dark.</p></div></li>
+        <li><small>28 Nov · Invoices</small><div><h3>A line that says you checked</h3><p>Invoice and credit-note PDFs now carry “Checked before sending with MarginGuard for Sellers” in small type. An owner or admin can turn it off under Company &amp; people.</p></div></li>
+        <li><small>28 Nov · Claims</small><div><h3>Straight from a claim email to the claim</h3><p>When a customer’s MarginGuard claim email brings you here, signing in takes you to that claim. If it isn’t on your Claims desk yet, you can add it there.</p></div></li>
+        <li><small>28 Nov · Lists</small><div><h3>Search on long lists</h3><p>Customers, items, prices, and sent invoices and credit notes have a search box, and long lists show a page at a time.</p></div></li>
+        <li><small>28 Nov · Security</small><div><h3>Ten security fixes</h3><p>Ten fixes to the tools used to look after accounts behind the scenes.</p></div></li>
+        <li><small>Coming soon · Claims</small><div><h3>Link with customers who use MarginGuard</h3><p>Pass claims, replies and credit notes straight between your account and your customer’s, once both sides agree. It isn’t switched on yet.</p></div></li>
+      </ol>
+    </div>
   </div>
 </section>
 
@@ -310,7 +333,7 @@
     <h2 class="vh" id="h-straight">Straight answers</h2>
     <div class="rows grid" data-rise>
       <div class="item" id="price"><h2>Price</h2><p>Free during early access. Pricing will be announced before anything is charged.</p></div>
-      <div class="item" id="limits"><h2>What it doesn’t do</h2><p>It sends nothing to your customers and sends no email: you download the files and send them. It doesn’t connect to a bank or an accounting system; your data comes in as CSV or Excel files.</p></div>
+      <div class="item" id="limits"><h2>What it doesn’t do</h2><p>It sends nothing to your customers: you download the files and send them yourself. It doesn’t connect to a bank or an accounting system; your data comes in as CSV or Excel files.</p></div>
       <div class="item" id="checks"><h2>How it decides</h2><p>Every finding comes from fixed checks on your own records, with the rows it rests on. Anything it can’t read safely is skipped with the reason.</p></div>
       <div class="item" id="trust"><h2>Security</h2><p>One company never sees another’s records. Two-step sign-in, a recovery code, and sessions that end after 30 minutes unused. Its limits today: no outside penetration test yet, and the database file is not encrypted on disk.</p></div>
       <div class="item" id="founder"><h2>Who makes it</h2><p>Tirthal Kothari, who also builds MarginGuard. Questions and requests by email.</p><a class="more" href="mailto:margingaurd@gmail.com">Write to me</a></div>
@@ -361,7 +384,7 @@
         <p class="foot-switch">Buying from suppliers? <a href="../">MarginGuard for buyers</a></p>
       </div>
       <nav class="foot-cols" aria-label="Footer">
-        <div><h2 class="foot-h">Product</h2><ul><li><a href="#how">How it works</a></li><li><a href="#product">What it does</a></li><li><a href="#with">Works with MarginGuard</a></li></ul></div>
+        <div><h2 class="foot-h">Product</h2><ul><li><a href="#how">How it works</a></li><li><a href="#product">What it does</a></li><li><a href="#with">Works with MarginGuard</a></li><li><a href="#new">What’s new</a></li></ul></div>
         <div><h2 class="foot-h">Straight answers</h2><ul><li><a href="#price">Price</a></li><li><a href="#limits">What it doesn’t do</a></li><li><a href="#trust">Security</a></li></ul></div>
         <div><h2 class="foot-h">Company</h2><ul><li><a href="../">MarginGuard for buyers</a></li><li><a href="/">Tirthal Kothari</a></li></ul></div>
         <div><h2 class="foot-h">Account</h2><ul><li><a href="https://sellers.tirthalkothari.com/#/signup">Create account</a></li><li><a href="https://sellers.tirthalkothari.com/">Sign in</a></li><li><a href="mailto:margingaurd@gmail.com">margingaurd@gmail.com</a></li></ul></div>

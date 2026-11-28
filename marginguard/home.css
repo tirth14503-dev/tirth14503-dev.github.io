@@ -347,7 +347,7 @@ html.js .no-script,html:not(.js) .contact-form{display:none}   /* the form posts
 .change-list li:first-child{border-top:0;padding-top:0}
 .change-list small{grid-column:1 / span 2;font-family:var(--sans);font-size:13.5px;line-height:1.4;color:var(--ink2)}
 .change-list li>div{grid-column:3 / span 6}
-.change-list h2{font-family:var(--sans);font-weight:600;font-size:17px;line-height:1.35;margin-bottom:3px}
+.change-list h2,.change-list h3{font-family:var(--sans);font-weight:600;font-size:17px;line-height:1.35;margin-bottom:3px}
 .change-list p{font-size:17.5px;line-height:1.5}
 .sec.last{padding-bottom:88px}
 
