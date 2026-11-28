@@ -101,3 +101,9 @@
 
 /* the calculator: a shorter headline, so the assumption note is on the first screen */
 .rp-try-text h1{font-size:clamp(38px,4vw,58px);margin-bottom:20px}
+
+/* industry pages (for/…): the three checks reuse the homepage's who-it's-for tiles; then what you need */
+.ind-checks{margin-bottom:40px}
+.ind-files{max-width:720px}
+.ind-files h3{font-family:var(--display);font-weight:500;font-size:clamp(22px,1.8vw,26px);color:var(--head);margin:0 0 14px}
+.opening .act .btn-line{margin-left:0}

@@ -1680,3 +1680,6 @@ html.ask-open{overflow:hidden}
 .btn-line{display:inline-flex;align-items:center;gap:8px;padding:11px 16px 12px;border:1.5px solid var(--deep);background:var(--paper);color:var(--deep);font:600 15.5px/1 var(--sans);text-decoration:none}
 .btn-line:hover{background:var(--margin)}
 .btn-line:focus-visible{outline:2px solid var(--pen);outline-offset:3px}
+
+/* the homepage tiles link to the industry pages */
+.who-tile .who-more{margin-top:14px}
