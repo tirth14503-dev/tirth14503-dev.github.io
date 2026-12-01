@@ -31,11 +31,10 @@ gtag('config','G-3858WEPE8Y');
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "MarginGuard", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Supplier invoice audit", "operatingSystem": "Web browser", "url": "https://tirthalkothari.com/marginguard/", "description": "Drop supplier invoices and purchase orders and see what you likely overpaid, with the rows behind every amount. Free during early access.", "image": "https://tirthalkothari.com/marginguard/media/og-marginguard.png?v=2", "screenshot": "https://tirthalkothari.com/marginguard/media/screen-overview-1600.jpg", "inLanguage": "en", "isAccessibleForFree": true, "featureList": ["Free overpayment scan before signup", "Invoice price and quantity checks against orders and receipts", "PDF and scanned invoice reading", "Freight audit with diesel fuel surcharge checks", "Cost insights from saved invoice lines"], "author": {"@type": "Person", "name": "Tirthal Kothari", "url": "https://tirthalkothari.com/"}, "publisher": {"@id": "https://tirthalkothari.com/marginguard/#organization"}}, {"@type": "FAQPage", "@id": "https://tirthalkothari.com/marginguard/#questions", "url": "https://tirthalkothari.com/marginguard/#questions", "mainEntity": [{"@type": "Question", "name": "Where am I overpaying suppliers?", "acceptedAnswer": {"@type": "Answer", "text": "MarginGuard compares each supplier invoice line with its purchase order, what arrived and the agreed price. The most common differences it flags:\na unit price above the order or contract price\nmore units billed than were received, after returns\nthe same line or invoice billed twice\ntax or freight above what was agreed\ninvoices paid twice or above their amount"}}, {"@type": "Question", "name": "What is the free scan?", "acceptedAnswer": {"@type": "Answer", "text": "Drop in supplier invoices and purchase orders, and add goods receipts if you have them. Prices, quantities, items billed but not received and invoices sent twice are checked.\nYou see how much you likely overpaid, a separate amount that needs a look, and counts by type. It needs no account, and nothing is stored unless you create one."}}, {"@type": "Question", "name": "Can I try it without uploading?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The example opens the real app on a fictional company’s records, with no sign-up. It is read-only: nothing you do there is saved or sent.\nWhen you want to check your own invoices, the free scan needs no account either."}}, {"@type": "Question", "name": "What files do I need?", "acceptedAnswer": {"@type": "Answer", "text": "Supplier invoices and purchase orders, as CSV, Excel or PDF. Receipts, stock levels and payment records are optional and add more checks.\nYou match the columns when you import, so your files don’t need a fixed layout."}}, {"@type": "Question", "name": "Is a finding proof the supplier overcharged?", "acceptedAnswer": {"@type": "Answer", "text": "No. A finding means two of your records disagree, and there may be a reason, such as an approved price change or a receipt that hasn’t been entered yet.\nEvery finding shows its working, and you check the source rows before you raise it with the supplier."}}, {"@type": "Question", "name": "How do I get the money back?", "acceptedAnswer": {"@type": "Answer", "text": "Start a claim from any finding, check the letter, and send it from your own mailbox or from MarginGuard’s. The supplier’s reply and credit note are attached to the claim.\nThe overview keeps what was found, what you raised and what came back. Nothing counts as recovered until you confirm it."}}, {"@type": "Question", "name": "Is my data safe?", "acceptedAnswer": {"@type": "Answer", "text": "Free-scan files are checked in memory and not stored.\nEvery connection uses HTTPS.\nEach company’s records sit in their own workspace, which other customers can’t see.\nEvery password sign-in also needs a 6-digit code emailed to you.\nYou can download all your data, or delete your account, yourself at any time."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "MarginGuard is free during early access. Pricing will be announced before anything is charged."}}]}, {"@type": "Organization", "@id": "https://tirthalkothari.com/marginguard/#organization", "name": "MarginGuard", "url": "https://tirthalkothari.com/marginguard/", "logo": "https://tirthalkothari.com/marginguard/media/mg-logo-512.png", "email": "margingaurd@gmail.com", "founder": {"@type": "Person", "name": "Tirthal Kothari", "url": "https://tirthalkothari.com/"}}]}</script>
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="../assets/fonts/fraunces-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../assets/fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="home3d.css?v=1">
-<link rel="stylesheet" href="home3d-ask.css?v=1">
+<link rel="preload" href="../assets/fonts/lato-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="home3d.css?v=2">
+<link rel="stylesheet" href="home3d-ask.css?v=2">
 <script>
 /* Before the first paint. "js": scripts run. "rise": section headings rise once (not with reduced motion).
    The 3D is loaded after the page has painted, and only with WebGL, no reduced motion, no data saver and a device with
@@ -52,7 +51,7 @@ gtag('config','G-3858WEPE8Y');
   if (!able) return;
   var go = function () {
     var s = document.createElement('script'); s.src = '../assets/vendor/three-r128.min.js';
-    s.onload = function () { var m = document.createElement('script'); m.src = 'home3d-scene.js?v=13'; document.body.appendChild(m); };
+    s.onload = function () { var m = document.createElement('script'); m.src = 'home3d-scene.js?v=14'; document.body.appendChild(m); };
     document.body.appendChild(s);
   };
   addEventListener('load', function () { (window.requestIdleCallback || function (f) { setTimeout(f, 300); })(go, { timeout: 1500 }); });
@@ -430,7 +429,7 @@ gtag('config','G-3858WEPE8Y');
     <div class="foot-base">
       <p>© 2026 MarginGuard</p>
       <p>Every company, person and figure in the pictures and the film is fictional.</p>
-      <p>Set in Fraunces and Instrument Sans, under the SIL Open Font License.</p>
+      <p>Set in Lato, under the SIL Open Font License.</p>
     </div>
   </div>
 </footer>

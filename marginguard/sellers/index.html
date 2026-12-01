@@ -31,11 +31,10 @@ gtag('config','G-3858WEPE8Y');
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "MarginGuard for Sellers", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Invoice checking and claims for suppliers", "operatingSystem": "Web browser", "url": "https://tirthalkothari.com/marginguard/sellers/", "description": "For suppliers: check each invoice against the customer’s order before it goes out, answer claims with proof, and see the money you’re missing. Early access.", "image": "https://tirthalkothari.com/marginguard/media/og-sellers.png?v=2", "inLanguage": "en", "author": {"@type": "Person", "name": "Tirthal Kothari", "url": "https://tirthalkothari.com/"}, "publisher": {"@id": "https://tirthalkothari.com/marginguard/#organization"}}, {"@type": "Organization", "@id": "https://tirthalkothari.com/marginguard/#organization", "name": "MarginGuard", "url": "https://tirthalkothari.com/marginguard/", "logo": "https://tirthalkothari.com/marginguard/media/mg-logo-512.png", "email": "margingaurd@gmail.com", "founder": {"@type": "Person", "name": "Tirthal Kothari", "url": "https://tirthalkothari.com/"}}]}</script>
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="../../assets/fonts/fraunces-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../../assets/fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../../assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../home3d.css?v=1">
-<link rel="stylesheet" href="../home3d-ask.css?v=1">
+<link rel="preload" href="../../assets/fonts/lato-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../home3d.css?v=2">
+<link rel="stylesheet" href="../home3d-ask.css?v=2">
 <script>
 /* Same rules as the buyers draft: "js", "rise" (not with reduced motion), and the 3D only after first paint, with WebGL,
    no reduced motion, no data saver and a capable device. ?still=1 shows the still version; ?snap=1 is for screenshots. */
@@ -50,7 +49,7 @@ gtag('config','G-3858WEPE8Y');
   var able = gl && !calm && !still && !c.saveData && (n.deviceMemory || 8) > 2 && (n.hardwareConcurrency || 8) > 2;
   if (!able) return;
   var add = function (src, next) { var s = document.createElement('script'); s.src = src; if (next) s.onload = next; document.body.appendChild(s); };
-  var go = function () { add('../../assets/vendor/three-r128.min.js', function () { add('story-sellers.js?v=1', function () { add('../home3d-scene.js?v=13'); }); }); };
+  var go = function () { add('../../assets/vendor/three-r128.min.js', function () { add('story-sellers.js?v=1', function () { add('../home3d-scene.js?v=14'); }); }); };
   addEventListener('load', function () { (window.requestIdleCallback || function (f) { setTimeout(f, 300); })(go, { timeout: 1500 }); });
 })();
 </script>
@@ -301,7 +300,7 @@ gtag('config','G-3858WEPE8Y');
     <div class="foot-base">
       <p>© 2026 MarginGuard</p>
       <p>Harbor Fasteners and every company and figure in the pictures is fictional.</p>
-      <p>Set in Fraunces and Instrument Sans, under the SIL Open Font License.</p>
+      <p>Set in Lato, under the SIL Open Font License.</p>
     </div>
   </div>
 </footer>

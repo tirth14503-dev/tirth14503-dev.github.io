@@ -103,8 +103,8 @@
   var cam = new T.PerspectiveCamera(30, 1, 0.1, 80);
   scene.add(new T.HemisphereLight(0xffffff, 0xf1ebe4, 0.92));
   var key = new T.DirectionalLight(0xfff6ec, 0.32); key.position.set(4, 7, 9); scene.add(key);
-  var rim = new T.DirectionalLight(0xf2c46b, 0.35); rim.position.set(-7, 2, -5); scene.add(rim);
-  var warm = new T.PointLight(0xf2c46b, 0.25, 30); warm.position.set(3, -2, 6); scene.add(warm);
+  var rim = new T.DirectionalLight(0xf7d79a, 0.35); rim.position.set(-7, 2, -5); scene.add(rim);
+  var warm = new T.PointLight(0xf7d79a, 0.25, 30); warm.position.set(3, -2, 6); scene.add(warm);
 
   /* ---------- paper: each record drawn on a canvas in the page's own fonts ---------- */
   var PW = 2.1, PH = 2.97, U = 640, UH = Math.round(U * PH / PW);    // design units 640 × 905
@@ -115,21 +115,21 @@
   function draw(spec) {
     var c = document.createElement('canvas'); c.width = res; c.height = Math.round(res * PH / PW);
     var x = c.getContext('2d'), k = res / U; x.scale(k, k);
-    x.fillStyle = '#FDFAF5'; x.fillRect(0, 0, U, UH);
+    x.fillStyle = '#FCFCFD'; x.fillRect(0, 0, U, UH);
     for (var i = 0; i < 140; i++) {                                  // a little fibre in the paper
-      x.strokeStyle = 'rgba(120,90,70,' + (0.015 + Math.random() * 0.03) + ')'; x.lineWidth = 1;
+      x.strokeStyle = 'rgba(90,96,110,' + (0.015 + Math.random() * 0.03) + ')'; x.lineWidth = 1;
       var px = Math.random() * U, py = Math.random() * UH; x.beginPath(); x.moveTo(px, py); x.lineTo(px + Math.random() * 30 - 15, py + Math.random() * 6 - 3); x.stroke();
     }
-    x.fillStyle = '#7A1F32'; x.font = '600 22px "Instrument Sans", sans-serif'; x.fillText(spec.kind, 44, 74);
-    x.textAlign = 'right'; x.fillStyle = '#22131A'; x.font = '600 23px "Instrument Sans", sans-serif'; x.fillText(spec.no, 596, 74); x.textAlign = 'left';
-    x.fillStyle = '#22131A'; x.font = '600 46px Fraunces, Georgia, serif'; x.fillText(spec.party, 44, 132);
-    x.fillStyle = '#5E4B50'; x.font = '400 21px "Instrument Sans", sans-serif';
+    x.fillStyle = '#172733'; x.font = '600 22px Lato, sans-serif'; x.fillText(spec.kind, 44, 74);
+    x.textAlign = 'right'; x.fillStyle = '#1D1D1F'; x.font = '600 23px Lato, sans-serif'; x.fillText(spec.no, 596, 74); x.textAlign = 'left';
+    x.fillStyle = '#1D1D1F'; x.font = '900 44px Lato, sans-serif'; x.fillText(spec.party, 44, 132);
+    x.fillStyle = '#4A4A4A'; x.font = '400 21px Lato, sans-serif';
     spec.meta.forEach(function (m, i) { x.fillText(m, 44, 178 + i * 31); });
     var y0 = 300, marks = {};
-    x.fillStyle = '#5E4B50'; x.font = '600 18px "Instrument Sans", sans-serif';
+    x.fillStyle = '#4A4A4A'; x.font = '600 18px Lato, sans-serif';
     spec.cols.forEach(function (t, i) { x.textAlign = i ? 'right' : 'left'; x.fillText(t, COLS[i], y0); });
-    x.strokeStyle = '#22131A'; x.lineWidth = 2; x.beginPath(); x.moveTo(44, y0 + 16); x.lineTo(596, y0 + 16); x.stroke();
-    x.font = '400 23px "Instrument Sans", sans-serif'; x.fillStyle = '#22131A';
+    x.strokeStyle = '#1D1D1F'; x.lineWidth = 2; x.beginPath(); x.moveTo(44, y0 + 16); x.lineTo(596, y0 + 16); x.stroke();
+    x.font = '400 23px Lato, sans-serif'; x.fillStyle = '#1D1D1F';
     spec.rows.forEach(function (r, ri) {
       var y = y0 + 60 + ri * 52;
       r.forEach(function (t, i) {
@@ -137,14 +137,14 @@
         var w = x.measureText(t).width;
         marks['r' + ri + 'c' + i] = { x: i ? COLS[i] - w : COLS[i], y: y - 19, w: w, h: 25 };
       });
-      x.strokeStyle = 'rgba(34,19,26,.14)'; x.lineWidth = 1; x.beginPath(); x.moveTo(44, y + 20); x.lineTo(596, y + 20); x.stroke();
+      x.strokeStyle = 'rgba(29,29,31,.14)'; x.lineWidth = 1; x.beginPath(); x.moveTo(44, y + 20); x.lineTo(596, y + 20); x.stroke();
     });
     var ty = y0 + 60 + spec.rows.length * 52 + 40;
-    x.strokeStyle = '#22131A'; x.lineWidth = 2; x.beginPath(); x.moveTo(300, ty - 34); x.lineTo(596, ty - 34); x.stroke();
-    x.textAlign = 'left'; x.font = '600 23px "Instrument Sans", sans-serif'; x.fillText(spec.total[0], 300, ty);
-    x.textAlign = 'right'; x.font = '600 30px Fraunces, Georgia, serif'; x.fillText(spec.total[1], 596, ty + 2);
+    x.strokeStyle = '#1D1D1F'; x.lineWidth = 2; x.beginPath(); x.moveTo(300, ty - 34); x.lineTo(596, ty - 34); x.stroke();
+    x.textAlign = 'left'; x.font = '600 23px Lato, sans-serif'; x.fillText(spec.total[0], 300, ty);
+    x.textAlign = 'right'; x.font = '900 30px Lato, sans-serif'; x.fillText(spec.total[1], 596, ty + 2);
     var tw = x.measureText(spec.total[1]).width; marks.total = { x: 596 - tw, y: ty - 24, w: tw, h: 31 };
-    x.textAlign = 'left'; x.fillStyle = '#5E4B50'; x.font = '400 18px "Instrument Sans", sans-serif'; x.fillText(spec.foot, 44, UH - 56);
+    x.textAlign = 'left'; x.fillStyle = '#4A4A4A'; x.font = '400 18px Lato, sans-serif'; x.fillText(spec.foot, 44, UH - 56);
     var tex = new T.CanvasTexture(c); tex.encoding = T.sRGBEncoding; tex.anisotropy = maxAniso;
     return { tex: tex, marks: marks };
   }
@@ -152,8 +152,8 @@
 
   var deck = new T.Group(); scene.add(deck);
   var geo = new T.BoxGeometry(PW, PH, 0.012);
-  var edge = new T.MeshStandardMaterial({ color: 0xd9cfc3, roughness: 0.9 });
-  var back = new T.MeshStandardMaterial({ color: 0xefe8df, roughness: 0.92 });
+  var edge = new T.MeshStandardMaterial({ color: 0xd8d8dd, roughness: 0.9 });
+  var back = new T.MeshStandardMaterial({ color: 0xefeff2, roughness: 0.92 });
   var sheets = [];
 
   /* the pen: a hand-drawn loop around a cell, or a line under it, drawn as the scroll goes */
@@ -179,24 +179,24 @@
   function stampTex(lines) {
     var c = document.createElement('canvas'); c.width = c.height = 320; var x = c.getContext('2d');
     x.translate(160, 160); x.rotate(-0.18);
-    x.strokeStyle = '#A16207'; x.fillStyle = '#A16207'; x.lineWidth = 7;
+    x.strokeStyle = '#C47A0A'; x.fillStyle = '#C47A0A'; x.lineWidth = 7;
     x.beginPath(); x.arc(0, 0, 140, 0, Math.PI * 2); x.stroke();
     x.lineWidth = 2.5; x.beginPath(); x.arc(0, 0, 124, 0, Math.PI * 2); x.stroke();
-    x.textAlign = 'center'; x.font = '600 40px "Instrument Sans", sans-serif'; x.fillText(lines[0], 0, -16);
-    x.font = 'italic 600 ' + (lines[1].length > 9 ? 44 : 54) + 'px Fraunces, Georgia, serif'; x.fillText(lines[1], 0, 46);
+    x.textAlign = 'center'; x.font = '600 40px Lato, sans-serif'; x.fillText(lines[0], 0, -16);
+    x.font = '900 ' + (lines[1].length > 9 ? 40 : 50) + 'px Lato, sans-serif'; x.fillText(lines[1], 0, 46);
     var t = new T.CanvasTexture(c); t.encoding = T.sRGBEncoding; return t;
   }
 
   /* on white, paper needs help to read: a soft drop shadow behind each sheet and a thin warm outline round it */
   function softShadow() {
     var c = document.createElement('canvas'); c.width = 256; c.height = 352; var x = c.getContext('2d');
-    x.shadowColor = 'rgba(46,30,24,1)'; x.shadowBlur = 34; x.shadowOffsetX = 1000;
+    x.shadowColor = 'rgba(23,39,51,1)'; x.shadowBlur = 34; x.shadowOffsetX = 1000;
     x.fillStyle = '#000'; x.fillRect(48 - 1000, 48, 160, 256);
     return new T.CanvasTexture(c);
   }
   var shadowGeo = new T.PlaneGeometry(PW * 256 / 160, PH * 352 / 256), outlineGeo = new T.EdgesGeometry(geo);
   var shadowMat = new T.MeshBasicMaterial({ map: softShadow(), transparent: true, opacity: 0.34, depthWrite: false });
-  var outlineMat = new T.LineBasicMaterial({ color: 0xcfc5b8 });
+  var outlineMat = new T.LineBasicMaterial({ color: 0xcdcdd3 });
   function dress(mesh) {
     var sh = new T.Mesh(shadowGeo, shadowMat); sh.position.set(0.09, -0.15, -0.045); sh.renderOrder = -1; mesh.add(sh);
     mesh.add(new T.LineSegments(outlineGeo, outlineMat));
@@ -218,11 +218,11 @@
     });
     if (S.coins) {
       var coinGeo = new T.CylinderGeometry(0.17, 0.17, 0.038, 48);
-      var coinMat = new T.MeshStandardMaterial({ color: 0xc48a2c, metalness: 0.55, roughness: 0.35, emissive: 0x2a1804, emissiveIntensity: 0.2 });
+      var coinMat = new T.MeshStandardMaterial({ color: 0xe09019, metalness: 0.55, roughness: 0.35, emissive: 0x2a1a04, emissiveIntensity: 0.2 });
       for (var c = 0; c < 6; c++) { var coin = new T.Mesh(coinGeo, coinMat); coin.visible = false; deck.add(coin); coins.push(coin); }
     }
     if (S.markers) {                                                   // a highlighter over the fields being matched
-      markers = new T.MeshBasicMaterial({ color: 0xf2c46b, transparent: true, opacity: 0, depthWrite: false });
+      markers = new T.MeshBasicMaterial({ color: 0xf7d79a, transparent: true, opacity: 0, depthWrite: false });
       S.markers.cells.forEach(function (h) {
         var m = cell(h[0], h[1]), hl = new T.Mesh(new T.PlaneGeometry((m.w + 18) / U * PW, (m.h + 12) / UH * PH), markers);
         hl.position.copy(local(m.x + m.w / 2, m.y + m.h / 2, 0.0068)); sheets[h[0]].add(hl);
@@ -230,7 +230,7 @@
     }
     if (S.links && S.links.length) {                                   // the lines that join a field to its match
       var lg = new T.BufferGeometry(); lg.setAttribute('position', new T.BufferAttribute(new Float32Array(S.links.length * 6), 3));
-      links = new T.LineSegments(lg, new T.LineBasicMaterial({ color: 0xa16207, transparent: true, opacity: 0 })); scene.add(links);
+      links = new T.LineSegments(lg, new T.LineBasicMaterial({ color: 0xe09019, transparent: true, opacity: 0 })); scene.add(links);
     }
   }
 
@@ -351,8 +351,8 @@
     stir();
   }
   var fonts = document.fonts && document.fonts.load ? Promise.all([
-    document.fonts.load('600 46px Fraunces'), document.fonts.load('italic 600 54px Fraunces'),
-    document.fonts.load('400 23px "Instrument Sans"'), document.fonts.load('600 23px "Instrument Sans"')
+    document.fonts.load('900 44px Lato'), document.fonts.load('700 23px Lato'),
+    document.fonts.load('400 23px Lato'), document.fonts.load('900 23px Lato')
   ]) : Promise.resolve();
   fonts.then(start, start).catch(function () { root.classList.remove('gl-on'); });
 })();
