@@ -371,3 +371,15 @@ h1 em,.sec-h em,.closing h2 em,.film-text h2 em{font-style:normal;color:var(--go
 .trust li::before{background:var(--amber)}
 .trust-grid li::marker,.faq li::marker{color:var(--amber)}
 .still .sh b{letter-spacing:-.02em}
+/* The hook, one demo finding with its rows, and the way into the estimate */
+h1.hook{font-size:clamp(30px,3.4vw,52px);line-height:1.06}
+.demo-find{margin:22px 0 0;padding:16px 18px;max-width:560px;background:#fff;border-radius:14px;box-shadow:inset 0 0 0 1.5px var(--hair)}
+.demo-find figcaption{font-size:14px;color:var(--ink-2)}
+.demo-tag{display:inline-block;margin-right:6px;padding:1px 8px;border-radius:999px;background:var(--amber);color:#172733;font-weight:900;font-size:12px;text-transform:uppercase}
+.demo-find table{width:100%;margin:10px 0;border-collapse:collapse;font-size:14.5px;font-variant-numeric:tabular-nums}
+.demo-find th,.demo-find td{padding:6px 0;border-bottom:1px solid var(--hair);text-align:right}
+.demo-find th:first-child{text-align:left;padding-right:10px}
+.demo-find tbody th{font-weight:400}
+.demo-find p{margin:0;font-size:15px}
+.est-entry{margin-top:12px}
+.est-open{min-height:44px;padding:0;border:0;background:none;color:var(--ink);font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}

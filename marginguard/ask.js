@@ -247,6 +247,10 @@
   var heroIn = document.getElementById('ask-q');
   form.addEventListener('submit', function (e) { e.preventDefault(); ask(heroIn.value); heroIn.value = ''; });
   more.addEventListener('submit', function (e) { e.preventDefault(); ask(moreIn.value); moreIn.value = ''; });
+  // "Get an estimate" near the top of the page opens the same answer, with its two-question estimate.
+  [].forEach.call(document.querySelectorAll('[data-ask-open]'), function (b) {
+    b.addEventListener('click', function () { var it = byId[b.getAttribute('data-ask-open')]; if (it) ask(it.q); });
+  });
   [].forEach.call(form.querySelectorAll('[data-ask]'), function (b) {
     b.addEventListener('click', function () { var it = byId[b.getAttribute('data-ask')]; ask(it ? it.q : b.textContent); });
   });

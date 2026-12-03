@@ -33,7 +33,7 @@ gtag('config','G-3858WEPE8Y');
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/lato-900.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="home3d.css?v=2">
+<link rel="stylesheet" href="home3d.css?v=3">
 <link rel="stylesheet" href="home3d-ask.css?v=2">
 <script>
 /* Before the first paint. "js": scripts run. "rise": section headings rise once (not with reduced motion).
@@ -61,7 +61,7 @@ gtag('config','G-3858WEPE8Y');
 <script src="contact.js?v=3" defer></script>
 <script src="home.js?v=10" defer></script>
 <script src="ask-buyers.js?v=2" defer></script>
-<script src="ask.js?v=2" defer></script>
+<script src="ask.js?v=3" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -74,7 +74,6 @@ gtag('config','G-3858WEPE8Y');
       <a href="#catches">What it catches</a>
       <a href="pricing.html">Pricing</a>
       <a href="security.html">Security</a>
-      <a href="sellers/">For suppliers</a>
       <a data-launch href="https://app.tirthalkothari.com/">Sign in</a>
     </nav>
     <a class="btn" data-launch="free-scan" href="https://app.tirthalkothari.com/#/free-scan">Run a free scan</a>
@@ -99,8 +98,19 @@ gtag('config','G-3858WEPE8Y');
     <section class="hero" id="top" aria-labelledby="h1">
       <div class="wrap"><div class="hero-text" id="free-scan">
         <p class="hero-k">Free supplier invoice scan. Early access.</p>
-        <h1 id="h1">Find the money your suppliers <em>overbilled you.</em></h1>
+        <h1 id="h1" class="hook">QuickBooks catches the same bill twice. It doesn’t catch the price that crept up <em>4% on every invoice.</em></h1>
         <p class="lede">MarginGuard checks each supplier invoice line against its purchase order, what arrived and the agreed price, and shows the rows behind every amount.</p>
+        <figure class="demo-find" aria-labelledby="demo-find-h">
+          <figcaption id="demo-find-h"><span class="demo-tag">Demo</span> One finding, with its rows. Fictional supplier and figures.</figcaption>
+          <table>
+            <thead><tr><th scope="col">Record</th><th scope="col">Quantity</th><th scope="col">Unit price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Purchase order PO-2001, row 2</th><td>500</td><td>25.00</td></tr>
+              <tr><th scope="row">Invoice INV-884, row 14</th><td>500</td><td><b>26.00</b></td></tr>
+            </tbody>
+          </table>
+          <p>Billed 4% above the order: 500 × 1.00 = <b>$500.00</b> to check with Acme Industrial.</p>
+        </figure>
         <a class="drop" id="drop" data-launch="free-scan" href="https://app.tirthalkothari.com/#/free-scan" aria-describedby="drop-help">
           <svg class="drop-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 5h17l9 9v29H12z" fill="#fff" stroke="currentColor" stroke-width="2"/><path d="M29 5v9h9" fill="none" stroke="currentColor" stroke-width="2"/><path class="drop-ic-pen" d="M17 27l5 5 10-11" fill="none" stroke-width="2.6"/></svg>
           <span class="drop-h"><span class="drop-fine">Drop your supplier invoices and orders here</span><span class="drop-touch">Scan your supplier invoices and orders</span></span>
@@ -114,6 +124,7 @@ gtag('config','G-3858WEPE8Y');
           <p id="drop-say" role="status">One more step. The scan runs on MarginGuard’s own page: open it and drop the same files there. This page doesn’t upload anything.</p>
           <p class="drop-next-act"><button type="button" class="btn btn-big" id="drop-send" hidden>Scan these files<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button><a class="btn btn-big" id="drop-open" data-launch="free-scan" href="https://app.tirthalkothari.com/#/free-scan">Open the free scan<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a><button type="button" class="rp-reset" id="drop-clear">Choose other files</button></p>
         </div>
+        <p class="est-entry"><button type="button" class="est-open" data-ask-open="overpay">How much might you be overpaying? Get an estimate</button></p>
         <ul class="trust" aria-label="About the free scan">
           <li>Free. In minutes. No account.</li>
           <li>Checked in memory, never stored</li>
@@ -180,9 +191,9 @@ gtag('config','G-3858WEPE8Y');
     <ol class="ledger">
       <li class="rv"><div><h3>Unit price above the order or contract price</h3><span class="why">A unit price that crept up between the purchase order and the invoice.</span></div><p class="eg">Ordered at 12.50, billed at <span class="pen">14.00<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M15 9C29 2 71 1 89 7c13 5 12 22-3 27-20 6-60 6-75-1C-2 26 0 12 16 7c14-4 36-5 49-3"/></svg></span></p><p class="go"><a href="for/distributors/">More for distributors</a></p></li>
       <li class="rv"><div><h3>More units billed than were received, after returns</h3><span class="why">Materials invoiced in full when your receipts show fewer came in, or some went back.</span></div><p class="eg">Billed 55, received and kept <span class="pen">48<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M15 9C29 2 71 1 89 7c13 5 12 22-3 27-20 6-60 6-75-1C-2 26 0 12 16 7c14-4 36-5 49-3"/></svg></span></p><p class="go"><a href="for/manufacturers/">More for manufacturers</a></p></li>
-      <li class="rv"><div><h3>Freight above the order, or charged twice</h3><span class="why">The same order’s freight on two invoices, or a carrier charging above your agreed rate for the lane.</span></div><p class="eg">One order, freight on <span class="pen">2 invoices<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M15 9C29 2 71 1 89 7c13 5 12 22-3 27-20 6-60 6-75-1C-2 26 0 12 16 7c14-4 36-5 49-3"/></svg></span></p><p class="go"><a href="for/freight/">More for freight</a></p></li>
       <li class="rv"><div><h3>The same line or invoice billed twice</h3><span class="why">Set aside until you check whether both were paid.</span></div><p class="eg"><span class="pen">INV-502<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M15 9C29 2 71 1 89 7c13 5 12 22-3 27-20 6-60 6-75-1C-2 26 0 12 16 7c14-4 36-5 49-3"/></svg></span> on two lines</p><p class="go"><span>Needs your invoices</span></p></li>
       <li class="rv"><div><h3>Invoices paid twice, or paid above their amount</h3><span class="why">Flagged when your files include payment records.</span></div><p class="eg">Paid twice, or above the invoice</p><p class="go"><span>Needs your payment records</span></p></li>
+      <li class="rv"><div><h3>Freight above the order, or charged twice</h3><span class="why">The same order’s freight on two invoices, or a carrier charging above your agreed rate for the lane.</span></div><p class="eg">One order, freight on <span class="pen">2 invoices<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M15 9C29 2 71 1 89 7c13 5 12 22-3 27-20 6-60 6-75-1C-2 26 0 12 16 7c14-4 36-5 49-3"/></svg></span></p><p class="go"><a href="for/freight/">More for freight</a></p></li>
     </ol>
   </div>
 </section>
@@ -198,9 +209,9 @@ gtag('config','G-3858WEPE8Y');
       <button type="button" role="tab" id="tab-recovery" aria-controls="recovery" aria-selected="false" tabindex="-1">Recovery</button>
       <button type="button" role="tab" id="tab-trends" aria-controls="costs" aria-selected="false" tabindex="-1">Price trends</button>
       <button type="button" role="tab" id="tab-suppliers" aria-controls="show-suppliers" aria-selected="false" tabindex="-1">Suppliers</button>
-      <button type="button" role="tab" id="tab-freight" aria-controls="freight" aria-selected="false" tabindex="-1">Freight</button>
       <button type="button" role="tab" id="tab-accountants" aria-controls="show-accountants" aria-selected="false" tabindex="-1">Accountants</button>
       <button type="button" role="tab" id="tab-files" aria-controls="show-files" aria-selected="false" tabindex="-1">Any file in</button>
+      <button type="button" role="tab" id="tab-freight" aria-controls="freight" aria-selected="false" tabindex="-1">Freight</button>
     </div>
     <div class="show-panels">
       <div class="show-panel is-on" role="tabpanel" id="show-find" aria-labelledby="tab-find" tabindex="0">
