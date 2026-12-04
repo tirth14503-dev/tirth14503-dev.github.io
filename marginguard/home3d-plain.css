@@ -1,0 +1,23 @@
+/* The buyers homepage without the template tells (4 Dec 2026): less motion, plain text instead of pills, one-colour
+   headings with amber kept for money, 8px corners, a neutral 3D background and a small table for the figures.
+   Loaded only by marginguard/index.html, after home3d.css and home3d-ask.css, which the Sellers page still uses. */
+.stage-sticky{background:var(--bg)}
+h1 em,.sec-h em,.closing h2 em,.film-text h2 em{color:inherit}
+.btn,.drop-go,.menu-button,.demo-entry .btn-line,.scan-bar,.ask-chips button,.ask-chips .ask-chip{border-radius:8px}
+.beat-card,.drop,.drop-next,.rp-sheet,.demo-find,.show-shot,.film-frame,.ask-box,.mast-nav,.rp-in,.contact-form input,.contact-form select,.contact-form textarea{border-radius:8px}
+.demo-tag{padding:0;border-radius:0;background:none;color:var(--ink);font-size:inherit;text-transform:none}
+.demo-tag::after{content:":"}
+.demo-find p b{color:#9A5B07}  /* amber for the money figure only, dark enough for small text */
+.trust-line{margin-top:22px;max-width:34em;font-size:15px;color:var(--ink-2)}
+.trust-grid li::marker,.faq li::marker{color:var(--ink-2)}
+.closing .demo a{font-weight:400;color:var(--ink-2)}
+.reads{width:100%;max-width:860px;margin-top:32px;border-collapse:collapse;font-size:17px}
+.reads th,.reads td{padding:14px 0;border-bottom:1px solid var(--hair);text-align:left;vertical-align:top}
+.reads th{width:6.5em;padding-right:20px;font-weight:900;font-size:22px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.reads td{color:var(--ink-2)}
+.reads td b{color:var(--ink)}
+.show-tabs{gap:4px 22px;border-bottom:1px solid var(--hair)}
+.show-tabs [role="tab"]{padding:0;border-radius:0;background:none;box-shadow:none;border-bottom:3px solid transparent}
+.show-tabs [role="tab"]:hover{box-shadow:none;border-bottom-color:var(--edge)}
+.show-tabs [role="tab"][aria-selected="true"]{background:none;color:var(--ink);box-shadow:none;border-bottom-color:var(--ink)}
+@media (max-width:600px){.reads th{width:4.5em;padding-right:12px;font-size:19px}}

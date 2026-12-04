@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en" class="no-js" data-look="plain">
 <head>
 <meta charset="utf-8">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3858WEPE8Y"></script>
@@ -35,6 +35,7 @@ gtag('config','G-3858WEPE8Y');
 <link rel="preload" href="../assets/fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="home3d.css?v=3">
 <link rel="stylesheet" href="home3d-ask.css?v=2">
+<link rel="stylesheet" href="home3d-plain.css?v=1">
 <script>
 /* Before the first paint. "js": scripts run. "rise": section headings rise once (not with reduced motion).
    The 3D is loaded after the page has painted, and only with WebGL, no reduced motion, no data saver and a device with
@@ -51,7 +52,7 @@ gtag('config','G-3858WEPE8Y');
   if (!able) return;
   var go = function () {
     var s = document.createElement('script'); s.src = '../assets/vendor/three-r128.min.js';
-    s.onload = function () { var m = document.createElement('script'); m.src = 'home3d-scene.js?v=14'; document.body.appendChild(m); };
+    s.onload = function () { var m = document.createElement('script'); m.src = 'home3d-scene.js?v=15'; document.body.appendChild(m); };
     document.body.appendChild(s);
   };
   addEventListener('load', function () { (window.requestIdleCallback || function (f) { setTimeout(f, 300); })(go, { timeout: 1500 }); });
@@ -97,8 +98,7 @@ gtag('config','G-3858WEPE8Y');
   <div class="stage-content">
     <section class="hero" id="top" aria-labelledby="h1">
       <div class="wrap"><div class="hero-text" id="free-scan">
-        <p class="hero-k">Free supplier invoice scan. Early access.</p>
-        <h1 id="h1" class="hook">QuickBooks catches the same bill twice. It doesn’t catch the price that crept up <em>4% on every invoice.</em></h1>
+        <h1 id="h1" class="hook">QuickBooks catches the same bill twice. It doesn’t catch the price that crept up 4% on every invoice.</h1>
         <p class="lede">MarginGuard checks each supplier invoice line against its purchase order, what arrived and the agreed price, and shows the rows behind every amount.</p>
         <figure class="demo-find" aria-labelledby="demo-find-h">
           <figcaption id="demo-find-h"><span class="demo-tag">Demo</span> One finding, with its rows. Fictional supplier and figures.</figcaption>
@@ -125,16 +125,12 @@ gtag('config','G-3858WEPE8Y');
           <p class="drop-next-act"><button type="button" class="btn btn-big" id="drop-send" hidden>Scan these files<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button><a class="btn btn-big" id="drop-open" data-launch="free-scan" href="https://app.tirthalkothari.com/#/free-scan">Open the free scan<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a><button type="button" class="rp-reset" id="drop-clear">Choose other files</button></p>
         </div>
         <p class="est-entry"><button type="button" class="est-open" data-ask-open="overpay">How much might you be overpaying? Get an estimate</button></p>
-        <ul class="trust" aria-label="About the free scan">
-          <li>Free. In minutes. No account.</li>
-          <li>Checked in memory, never stored</li>
-          <li>Nothing is sent to your suppliers</li>
-        </ul>
+        <p class="trust-line">The free scan takes minutes and needs no account. Your files are checked in memory, never stored, and nothing is sent to your suppliers.</p>
       </div></div>
     </section>
     <section class="story" id="story" aria-label="How it works, in four steps">
       <article class="beat" aria-labelledby="st-1">
-        <div class="wrap"><div class="beat-card rv">
+        <div class="wrap"><div class="beat-card">
           <span class="beat-n" aria-hidden="true">1</span>
           <h2 id="st-1">Drop your files</h2>
           <p>Invoices, orders and receipts, as spreadsheets, exports, PDFs or scans, up to 12 files at once. MarginGuard works out which is which, and a file it can’t read is named, never guessed.</p>
@@ -142,7 +138,7 @@ gtag('config','G-3858WEPE8Y');
         </div></div>
       </article>
       <article class="beat" aria-labelledby="st-2">
-        <div class="wrap"><div class="beat-card rv">
+        <div class="wrap"><div class="beat-card">
           <span class="beat-n" aria-hidden="true">2</span>
           <h2 id="st-2">It matches every line</h2>
           <p>Each invoice line is matched to its purchase order and to what arrived, after returns. Fixed rules you can read: price, quantity, duplicates, tax, freight, bank details and payments.</p>
@@ -150,7 +146,7 @@ gtag('config','G-3858WEPE8Y');
         </div></div>
       </article>
       <article class="beat" aria-labelledby="st-3">
-        <div class="wrap"><div class="beat-card rv">
+        <div class="wrap"><div class="beat-card">
           <span class="beat-n" aria-hidden="true">3</span>
           <h2 id="st-3">You see the proof</h2>
           <p>Every finding shows the rows behind it and the arithmetic. A finding is not proof on its own: you check the originals before you raise it, and nothing counts as recovered until you say so.</p>
@@ -158,7 +154,7 @@ gtag('config','G-3858WEPE8Y');
         </div></div>
       </article>
       <article class="beat" aria-labelledby="st-4">
-        <div class="wrap"><div class="beat-card rv">
+        <div class="wrap"><div class="beat-card">
           <span class="beat-n" aria-hidden="true">4</span>
           <h2 id="st-4">You get the money back</h2>
           <p>Start a claim from any finding, check the letter and send it from your own mailbox. The supplier’s reply and credit note stay with the claim until the money is back.</p>
@@ -173,27 +169,29 @@ gtag('config','G-3858WEPE8Y');
 <!-- ================= what it reads ================= -->
 <section class="sec proof" aria-labelledby="h-proof">
   <div class="wrap">
-    <h2 class="sec-h rv" id="h-proof">What it reads, and <em>how carefully.</em></h2>
-    <ul class="facts">
-      <li class="rv"><b>0</b><span class="l">wrong values on our sealed reading tests</span><span class="s">Test files the reader was never tuned on. What it can’t read for certain is marked “needs a look”.</span></li>
-      <li class="rv"><b>18</b><span class="l">file types read</span><span class="s">CSV and Excel, XML and JSON e-invoices, PDFs, scans and photos, Word files, emails and ZIP folders.</span></li>
-      <li class="rv"><b>50,000</b><span class="l">rows per file, up to 25 MB</span><span class="s">For each spreadsheet or CSV export, in an account.</span></li>
-      <li class="rv"><b>12</b><span class="l">files in one upload</span><span class="s">Drop them all at once. It works out which file is which.</span></li>
-    </ul>
+    <h2 class="sec-h" id="h-proof">The files it reads, and how carefully it reads them</h2>
+    <table class="reads">
+      <tbody>
+        <tr><th scope="row">0</th><td><b>wrong values on our sealed reading tests</b> Test files the reader was never tuned on. What it can’t read for certain is marked “needs a look”.</td></tr>
+        <tr><th scope="row">18</th><td><b>file types read</b> CSV and Excel, XML and JSON e-invoices, PDFs, scans and photos, Word files, emails and ZIP folders.</td></tr>
+        <tr><th scope="row">50,000</th><td><b>rows per file, up to 25 MB</b> For each spreadsheet or CSV export, in an account.</td></tr>
+        <tr><th scope="row">12</th><td><b>files in one upload</b> Drop them all at once. It works out which file is which.</td></tr>
+      </tbody>
+    </table>
   </div>
 </section>
 
 <!-- ================= what it catches (paper) ================= -->
 <section class="sec catches" id="catches" aria-labelledby="h-catches">
   <div class="wrap">
-    <h2 class="sec-h rv" id="h-catches">What the pen <em>catches.</em></h2>
+    <h2 class="sec-h" id="h-catches">Overcharges it looks for on every invoice line</h2>
     <p class="sec-lede">Fixed rules you can read, run on your own records. Each finding shows the rows behind it and the arithmetic. <a href="product.html#checks">Every check</a></p>
     <ol class="ledger">
-      <li class="rv"><div><h3>Unit price above the order or contract price</h3><span class="why">A unit price that crept up between the purchase order and the invoice.</span></div><p class="eg">Ordered at 12.50, billed at <span class="pen">14.00<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M15 9C29 2 71 1 89 7c13 5 12 22-3 27-20 6-60 6-75-1C-2 26 0 12 16 7c14-4 36-5 49-3"/></svg></span></p><p class="go"><a href="for/distributors/">More for distributors</a></p></li>
-      <li class="rv"><div><h3>More units billed than were received, after returns</h3><span class="why">Materials invoiced in full when your receipts show fewer came in, or some went back.</span></div><p class="eg">Billed 55, received and kept <span class="pen">48<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M15 9C29 2 71 1 89 7c13 5 12 22-3 27-20 6-60 6-75-1C-2 26 0 12 16 7c14-4 36-5 49-3"/></svg></span></p><p class="go"><a href="for/manufacturers/">More for manufacturers</a></p></li>
-      <li class="rv"><div><h3>The same line or invoice billed twice</h3><span class="why">Set aside until you check whether both were paid.</span></div><p class="eg"><span class="pen">INV-502<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M15 9C29 2 71 1 89 7c13 5 12 22-3 27-20 6-60 6-75-1C-2 26 0 12 16 7c14-4 36-5 49-3"/></svg></span> on two lines</p><p class="go"><span>Needs your invoices</span></p></li>
-      <li class="rv"><div><h3>Invoices paid twice, or paid above their amount</h3><span class="why">Flagged when your files include payment records.</span></div><p class="eg">Paid twice, or above the invoice</p><p class="go"><span>Needs your payment records</span></p></li>
-      <li class="rv"><div><h3>Freight above the order, or charged twice</h3><span class="why">The same order’s freight on two invoices, or a carrier charging above your agreed rate for the lane.</span></div><p class="eg">One order, freight on <span class="pen">2 invoices<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M15 9C29 2 71 1 89 7c13 5 12 22-3 27-20 6-60 6-75-1C-2 26 0 12 16 7c14-4 36-5 49-3"/></svg></span></p><p class="go"><a href="for/freight/">More for freight</a></p></li>
+      <li><div><h3>Unit price above the order or contract price</h3><span class="why">A unit price that crept up between the purchase order and the invoice.</span></div><p class="eg">Ordered at 12.50, billed at <span class="pen">14.00<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M15 9C29 2 71 1 89 7c13 5 12 22-3 27-20 6-60 6-75-1C-2 26 0 12 16 7c14-4 36-5 49-3"/></svg></span></p><p class="go"><a href="for/distributors/">More for distributors</a></p></li>
+      <li><div><h3>More units billed than were received, after returns</h3><span class="why">Materials invoiced in full when your receipts show fewer came in, or some went back.</span></div><p class="eg">Billed 55, received and kept <span class="pen">48<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M15 9C29 2 71 1 89 7c13 5 12 22-3 27-20 6-60 6-75-1C-2 26 0 12 16 7c14-4 36-5 49-3"/></svg></span></p><p class="go"><a href="for/manufacturers/">More for manufacturers</a></p></li>
+      <li><div><h3>The same line or invoice billed twice</h3><span class="why">Set aside until you check whether both were paid.</span></div><p class="eg"><span class="pen">INV-502<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M15 9C29 2 71 1 89 7c13 5 12 22-3 27-20 6-60 6-75-1C-2 26 0 12 16 7c14-4 36-5 49-3"/></svg></span> on two lines</p><p class="go"><span>Needs your invoices</span></p></li>
+      <li><div><h3>Invoices paid twice, or paid above their amount</h3><span class="why">Flagged when your files include payment records.</span></div><p class="eg">Paid twice, or above the invoice</p><p class="go"><span>Needs your payment records</span></p></li>
+      <li><div><h3>Freight above the order, or charged twice</h3><span class="why">The same order’s freight on two invoices, or a carrier charging above your agreed rate for the lane.</span></div><p class="eg">One order, freight on <span class="pen">2 invoices<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M15 9C29 2 71 1 89 7c13 5 12 22-3 27-20 6-60 6-75-1C-2 26 0 12 16 7c14-4 36-5 49-3"/></svg></span></p><p class="go"><a href="for/freight/">More for freight</a></p></li>
     </ol>
   </div>
 </section>
@@ -201,7 +199,7 @@ gtag('config','G-3858WEPE8Y');
 <!-- ================= inside the workspace: the eight-part tour, from the live page ================= -->
 <section class="sec tour" id="product" aria-labelledby="h-product">
   <div class="wrap">
-    <h2 class="sec-h rv" id="h-product">One workspace for <em>every invoice you pay.</em></h2>
+    <h2 class="sec-h" id="h-product">One workspace for every invoice you pay</h2>
     <p class="sec-lede">From the first finding to the credit note, in one place. <a href="product.html">How each part works</a></p>
     <div class="show-tabs" id="checks" role="tablist" aria-label="Parts of MarginGuard">
       <button type="button" role="tab" id="tab-find" aria-controls="show-find" aria-selected="true">Find overcharges</button>
@@ -254,10 +252,10 @@ gtag('config','G-3858WEPE8Y');
 <section class="sec try" id="try" aria-labelledby="h-try">
   <div class="wrap try-grid">
     <div>
-      <h2 class="sec-h rv" id="h-try">Change a figure. <em>The finding follows.</em></h2>
+      <h2 class="sec-h" id="h-try">Try the check on one example order</h2>
       <p class="sec-lede">This is the check MarginGuard runs on every invoice line, on one fictional order. Type a different price or quantity and the finding and the amount change as you type. It all happens in this page: nothing you type is sent anywhere.</p>
     </div>
-    <form class="rp-sheet" data-try="buyer" data-rise aria-label="Try the check on one fictional order" novalidate>
+    <form class="rp-sheet" data-try="buyer" aria-label="Try the check on one fictional order" novalidate>
         <div class="rp-sheet-bar"><b>One order, checked</b><span>Acme Industrial · VALVE-10</span></div>
         <table class="rp-tt">
           <thead><tr><th scope="col">Record</th><th scope="col" class="num">Quantity</th><th scope="col" class="num">Unit price</th></tr></thead>
@@ -289,7 +287,7 @@ gtag('config','G-3858WEPE8Y');
       </a>
     </figure>
     <div class="film-text">
-      <h2 class="rv" id="h-film">The Quiet <em>Leak</em></h2>
+      <h2 id="h-film">The Quiet Leak</h2>
       <p>One overcharge of $1.50 a unit, followed from a month-end close to the credit note. A film, with sound, 2:22.</p>
       <p class="fine">A dramatisation. Dana, Northgate Parts and Acme Industrial are fictional, and the product screens in it come from a demo workspace.</p>
     </div>
@@ -299,7 +297,7 @@ gtag('config','G-3858WEPE8Y');
 <!-- ================= trust (paper) ================= -->
 <section class="sec trust-sec" id="trust" aria-labelledby="h-trust">
   <div class="wrap">
-    <h2 class="sec-h rv" id="h-trust">Your data, the price, and <em>who you’ll deal with.</em></h2>
+    <h2 class="sec-h" id="h-trust">Your data, the price, and who you’ll deal with</h2>
     <div class="trust-grid">
       <div id="data">
         <h3>Your data</h3>
@@ -355,7 +353,7 @@ gtag('config','G-3858WEPE8Y');
 <!-- ================= questions (paper) ================= -->
 <section class="sec faq-sec" id="questions" aria-labelledby="h-questions">
   <div class="wrap">
-    <h2 class="sec-h rv" id="h-questions">Common <em>questions.</em></h2>
+    <h2 class="sec-h" id="h-questions">Common questions</h2>
     <div class="faq">
       <details id="q-overpay" open>
         <summary>Where am I overpaying suppliers?</summary>
@@ -410,10 +408,10 @@ gtag('config','G-3858WEPE8Y');
 <!-- ================= the last word ================= -->
 <section class="closing" aria-labelledby="h-closing">
   <div class="wrap rp-call">
-    <h2 class="rv" id="h-closing">See what you overpaid <em>last month.</em></h2>
+    <h2 id="h-closing">See what you overpaid last month</h2>
     <p>Drop in supplier invoices and purchase orders. The free scan needs no account, and the files aren’t stored.</p>
     <p class="act"><a class="btn btn-big" data-launch="free-scan" href="https://app.tirthalkothari.com/#/free-scan">Run a free scan<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a><span>or <a data-launch="signup" href="https://app.tirthalkothari.com/#/signup">create your account</a></span></p>
-    <p class="demo" data-demo hidden>Not ready to use your own files? <a href="https://app.tirthalkothari.com/demo">Try the example: no sign-up</a></p>
+    <p class="demo" data-demo hidden><a href="https://app.tirthalkothari.com/demo">Or try the example first, with no sign-up</a></p>
   </div>
 </section>
 
@@ -446,17 +444,13 @@ gtag('config','G-3858WEPE8Y');
 </footer>
 
 <script>
-/* the masthead takes a background once the page moves; section headings rise once as they arrive */
+/* the masthead takes a background once the page moves */
 (function () {
   var mast = document.getElementById('mast'), rs = document.documentElement.style, on = function () {
     mast.classList.toggle('scrolled', scrollY > 24);
     rs.setProperty('--hero-p', Math.min(1, Math.max(0, (scrollY / innerHeight - 0.3) / 0.5)).toFixed(3));   /* phones: the still art comes in after the hero */
   };
   on(); addEventListener('scroll', on, { passive: true });
-  var els = document.querySelectorAll('.rv');
-  if (!document.documentElement.classList.contains('rise') || !('IntersectionObserver' in window)) { [].forEach.call(els, function (e) { e.classList.add('in'); }); return; }
-  var io = new IntersectionObserver(function (en) { en.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
-  [].forEach.call(els, function (e) { io.observe(e); });
 })();
 </script>
 </body>

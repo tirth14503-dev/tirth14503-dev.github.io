@@ -245,6 +245,9 @@
   var inView = true, shown = !document.hidden, active = true;      // drawn only while the stage is in view AND the tab is shown
   /* the pile breathes on its own clock (bt), at about 30 fps, and only for 8 s after the last scroll or pointer move */
   var bt = 0, calm = false, drawn = 0, lastInput = 0, BREATHE_MS = 8000;
+  /* data-look="plain" (the buyers page): the pile holds still and follows the pointer only slightly */
+  var PLAIN = document.documentElement.getAttribute('data-look') === 'plain', DRIFT = PLAIN ? 0.25 : 1;
+  if (PLAIN) BREATHE_MS = 0;
   /* s follows the page, not a fixed screen count: step k is reached as its card's section reaches the top of the
      window, so a tall hero (phones) or a long step never puts the paper out of step with the words */
   var beatEls = [].slice.call(stage.querySelectorAll('.beat'));
@@ -290,7 +293,7 @@
     lerp3(deck.position, d0[0], d1[0], t);
     deck.scale.setScalar(d0[1] + (d1[1] - d0[1]) * t);
     lerp3(cam.position, S.cam[lay][a], S.cam[lay][a + 1], t);
-    cam.position.x += pmx * 0.35; cam.position.y += pmy * 0.22;
+    cam.position.x += pmx * 0.35 * DRIFT; cam.position.y += pmy * 0.22 * DRIFT;
     look.set(deck.position.x * 0.12, 0, 0); cam.lookAt(look);
     deck.updateMatrixWorld(true);
 
