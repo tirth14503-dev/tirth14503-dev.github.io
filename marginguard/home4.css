@@ -303,3 +303,7 @@ h1{font:900 clamp(32px,3.6vw,52px)/1.05 var(--display);letter-spacing:-.016em;wo
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+.limits th a{display:inline-block;padding:8px 0}
+.tmpl th,.tmpl td{padding-block:3px}.tmpl th{width:auto}
+.tmpl th a{padding:5px 0}.tmpl td{font-size:15px}
+#find .limits th,#find .limits td{padding-block:11px}.tmpl th a{padding:3px 0}
