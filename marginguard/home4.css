@@ -1,18 +1,17 @@
 /* MarginGuard homepage, December 2026: "the check strip".
-   Black is the customer's paperwork. Maroon is MarginGuard's hand on it. Amber marks counted money and nothing else.
+   Black is the customer's paperwork. Navy is MarginGuard's hand on it. Amber marks counted money and nothing else.
    State is a mark (tick, cross, ring), never colour alone. One authored moment on load; nothing moves on scroll. */
 
-@font-face{font-family:Besley;font-style:normal;font-weight:400 900;font-display:swap;src:url(fonts/besley-latin.woff2) format('woff2')}
-@font-face{font-family:"Besley standin";src:local("Georgia");size-adjust:114.6%;ascent-override:109.1%;descent-override:37.1%;line-gap-override:0%}
 @font-face{font-family:Lato;font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/lato-400.woff2) format('woff2')}
 @font-face{font-family:Lato;font-style:normal;font-weight:700;font-display:swap;src:url(../assets/fonts/lato-700.woff2) format('woff2')}
+@font-face{font-family:Lato;font-style:normal;font-weight:900;font-display:swap;src:url(../assets/fonts/lato-900.woff2) format('woff2')}
 @font-face{font-family:"Lato standin";src:local("Arial");size-adjust:97.4%;ascent-override:101.3%;descent-override:21.9%;line-gap-override:0%}
 
 :root{
-  --maroon:#3A141C;--maroon-deep:#2c0e15;--on-maroon:#fff;--rose:#eadfe1;--line-on-maroon:rgb(255 255 255 / .2);
-  --paper:#fff;--tint:#f5f1f2;--ink:#1f1518;--muted:#5f5357;--rule:#e2d9db;
+  --navy:#152f4b;--navy-deep:#0f2238;--on-navy:#fff;--mist:#dbe4ee;--line-on-navy:rgb(255 255 255 / .2);
+  --paper:#fff;--tint:#f4f6f8;--ink:#13233d;--muted:#56657a;--rule:#dce3e8;
   --amber:#f6c453;
-  --display:Besley,"Besley standin",Georgia,serif;--text:Lato,"Lato standin",Arial,sans-serif;
+  --display:Lato,"Lato standin",Arial,sans-serif;--text:Lato,"Lato standin",Arial,sans-serif;
   --out:cubic-bezier(.16,1,.3,1);
   --edge:clamp(20px,4vw,48px);
 }
@@ -23,16 +22,16 @@ h1,h2,h3,p,ul,ol,dl,dd,figure,table{margin:0;padding:0}
 p,li,td{text-wrap:pretty}
 ul,ol{list-style:none}
 a{color:inherit}
-::selection{background:var(--maroon);color:#fff}
-.field ::selection{background:#fff;color:var(--maroon)}
-.sheet ::selection{background:var(--maroon);color:#fff}
-:focus-visible{outline:2px solid var(--maroon);outline-offset:3px;border-radius:2px}
+::selection{background:var(--navy);color:#fff}
+.field ::selection{background:#fff;color:var(--navy)}
+.sheet ::selection{background:var(--navy);color:#fff}
+:focus-visible{outline:2px solid var(--navy);outline-offset:3px;border-radius:2px}
 .field :focus-visible{outline-color:#fff}
-.sheet :focus-visible{outline-color:var(--maroon)}
+.sheet :focus-visible{outline-color:var(--navy)}
 .wrap{width:100%;max-width:1228px;margin-inline:auto;padding-inline:var(--edge)}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .n{text-align:right;font-variant-numeric:tabular-nums}
-.skip{position:absolute;left:var(--edge);top:-80px;z-index:10;background:#fff;color:var(--maroon);padding:10px 14px;border-radius:4px;font-weight:700}
+.skip{position:absolute;left:var(--edge);top:-80px;z-index:10;background:#fff;color:var(--navy);padding:10px 14px;border-radius:4px;font-weight:700}
 .skip:focus{top:10px}
 
 /* ---------- buttons and links ---------- */
@@ -40,33 +39,33 @@ a{color:inherit}
   font:700 16px/1 var(--text);text-decoration:none;cursor:pointer;transition:transform .18s var(--out),background-color .18s,color .18s,border-color .18s}
 .btn:hover{transform:translateY(-1px)}
 .btn:active{transform:translateY(0) scale(.98);transition-duration:.06s}
-.btn-light{background:#fff;color:var(--maroon)}
-.btn-light:hover{background:var(--rose)}
+.btn-light{background:#fff;color:var(--navy)}
+.btn-light:hover{background:var(--mist)}
 .btn-line{border-color:rgb(255 255 255 / .55);color:#fff}
 .btn-line:hover{border-color:#fff;background:rgb(255 255 255 / .08)}
-.btn-ink{background:var(--maroon);color:#fff}
-.btn-ink:hover{background:var(--maroon-deep)}
-.link{font-weight:700;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;text-decoration-color:rgb(58 20 28 / .35);transition:text-decoration-color .18s}
+.btn-ink{background:var(--navy);color:#fff}
+.btn-ink:hover{background:var(--navy-deep)}
+.link{font-weight:700;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;text-decoration-color:rgb(21 47 75 / .35);transition:text-decoration-color .18s}
 .link:hover{text-decoration-color:currentColor}
 
-/* ---------- masthead, on the maroon field ---------- */
-.field{background:var(--maroon);color:var(--on-maroon)}
+/* ---------- masthead, on the navy field ---------- */
+.field{background:var(--navy);color:var(--on-navy)}
 .mast-row{display:flex;align-items:center;gap:28px;min-height:76px}
 .brand{display:inline-flex;align-items:center;gap:10px;font:700 20px/1 var(--text);text-decoration:none;margin-right:auto;min-height:44px}
 .brand svg{width:26px;height:26px}
 .brand .v{stroke:currentColor}
 .mast-nav{display:flex;align-items:center;gap:26px}
-.mast-nav a{font-size:15.5px;text-decoration:none;color:var(--rose);padding:12px 0;transition:color .18s}
+.mast-nav a{font-size:15.5px;text-decoration:none;color:var(--mist);padding:12px 0;transition:color .18s}
 .mast-nav a:hover{color:#fff;text-decoration:underline;text-underline-offset:6px}
 .mast .btn{min-height:42px;padding:0 18px;font-size:15px}
 .menu-button{display:none;min-height:44px;padding:0 16px;border-radius:6px;border:1.5px solid rgb(255 255 255 / .55);background:none;color:#fff;font:700 15px/1 var(--text);cursor:pointer}
 
 /* ---------- 1. hero ---------- */
 .hero .wrap{display:grid;grid-template-columns:minmax(0,10fr) minmax(0,12fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(28px,5vh,64px) clamp(40px,8vh,96px)}
-h1{font:700 clamp(33px,3.5vw,49px)/1.1 var(--display);letter-spacing:-.015em;text-wrap:balance}
-.lede{margin-top:22px;font-size:clamp(17px,1.35vw,19.5px);line-height:1.5;color:var(--rose);max-width:34em}
+h1{font:900 clamp(32px,3.6vw,52px)/1.05 var(--display);letter-spacing:-.016em;word-spacing:.05em;text-wrap:balance}
+.lede{margin-top:22px;font-size:clamp(17px,1.35vw,19.5px);line-height:1.5;color:var(--mist);max-width:34em}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.terms{margin-top:18px;font-size:14.5px;line-height:1.5;color:var(--rose);max-width:36em}
+.terms{margin-top:18px;font-size:14.5px;line-height:1.5;color:var(--mist);max-width:36em}
 
 /* the customer's invoice: a white sheet lying on the field */
 .sheet{container-type:inline-size;background:var(--paper);color:var(--ink);border-radius:3px;padding:clamp(18px,2.2vw,30px);box-shadow:0 1px 0 rgb(0 0 0 / .3),0 30px 60px -28px rgb(0 0 0 / .65)}
@@ -86,41 +85,41 @@ h1{font:700 clamp(33px,3.5vw,49px)/1.1 var(--display);letter-spacing:-.015em;tex
 .price-cell{position:relative}
 .price{width:4.6em;margin-right:-.5em;padding:11px .5em;border:0;border-radius:3px;background:transparent;color:inherit;font:700 16px/1.4 var(--text);text-align:right;font-variant-numeric:tabular-nums}
 .price:hover{background:var(--tint)}
-.price:focus{outline:2px solid var(--maroon);outline-offset:1px;background:#fff}
-.ring{position:absolute;right:-.85em;top:50%;width:5.3em;height:2.7em;translate:0 -58%;pointer-events:none;color:var(--maroon)}
+.price:focus{outline:2px solid var(--navy);outline-offset:1px;background:#fff}
+.ring{position:absolute;right:-.85em;top:50%;width:5.3em;height:2.7em;translate:0 -58%;pointer-events:none;color:var(--navy)}
 .ring svg{display:block;width:100%;height:100%;overflow:visible}
 .sheet[data-ok] .ring{display:none}
 .ring ellipse{fill:none;stroke:currentColor;stroke-width:2;stroke-dasharray:100;stroke-dashoffset:0;vector-effect:non-scaling-stroke}
 
 /* the check strip: one printed grid in one ink */
-.checks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1.5px solid var(--maroon);border-radius:3px}
-.check{padding:11px 10px 12px 11px;border-left:1.5px solid var(--maroon);font-size:13.5px;line-height:1.35;color:var(--muted)}
+.checks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1.5px solid var(--navy);border-radius:3px}
+.check{padding:11px 10px 12px 11px;border-left:1.5px solid var(--navy);font-size:13.5px;line-height:1.35;color:var(--muted)}
 .check:first-child{border-left:0}
-.check b{display:flex;align-items:center;gap:6px;font:700 14.5px/1.2 var(--text);white-space:nowrap;color:var(--maroon);margin-bottom:4px}
+.check b{display:flex;align-items:center;gap:6px;font:700 14.5px/1.2 var(--text);white-space:nowrap;color:var(--navy);margin-bottom:4px}
 .mark{flex:none;width:18px;height:18px}
 .mark path{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:square;stroke-dasharray:30;stroke-dashoffset:0}
 .check .cross{display:none}
-.check.bad{background:var(--maroon);color:var(--rose)}
+.check.bad{background:var(--navy);color:var(--mist)}
 .check.bad b{color:#fff}
 .check.bad .tick{display:none}
 .check.bad .cross{display:block}
 .result{margin-top:16px;font-size:clamp(17px,1.5vw,20px);line-height:1.4;font-weight:700;font-variant-numeric:tabular-nums}
 .result mark{color:inherit;padding:1px 5px;margin:0 -1px;border-radius:2px;background:linear-gradient(var(--amber),var(--amber)) no-repeat 0 0/100% 100%}
 .rows{margin-top:6px;font-size:13.5px;color:var(--muted)}
-.rows label{color:var(--maroon);font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.rows label{color:var(--navy);font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 /* when the sheet is narrow the strip becomes a list, one check a line */
 @container (max-width:480px){
   .checks{grid-template-columns:minmax(0,1fr)}
-  .check{display:grid;grid-template-columns:7.4em minmax(0,1fr);align-items:center;column-gap:8px;padding:7px 11px;border-left:0;border-top:1.5px solid var(--maroon)}
+  .check{display:grid;grid-template-columns:7.4em minmax(0,1fr);align-items:center;column-gap:8px;padding:7px 11px;border-left:0;border-top:1.5px solid var(--navy)}
   .check:first-child{border-top:0}
   .check b{margin-bottom:0}
 }
 
 /* the one authored moment: the four checks land in reading order, the price fails, the money is marked. */
 @keyframes draw{from{stroke-dashoffset:var(--len,30)}to{stroke-dashoffset:0}}
-@keyframes land{from{background-color:var(--paper);color:var(--muted)}to{background-color:var(--maroon);color:var(--rose)}}
+@keyframes land{from{background-color:var(--paper);color:var(--muted)}to{background-color:var(--navy);color:var(--mist)}}
 @keyframes sweep{from{background-size:0 100%}to{background-size:100% 100%}}
-@keyframes label{from{color:var(--maroon)}to{color:#fff}}
+@keyframes label{from{color:var(--navy)}to{color:#fff}}
 @media (prefers-reduced-motion:no-preference){
   .sheet:not([data-touched]) .check:nth-child(1){--d:.35s}
   .sheet:not([data-touched]) .check:nth-child(2){--d:.48s}
@@ -135,7 +134,7 @@ h1{font:700 clamp(33px,3.5vw,49px)/1.1 var(--display);letter-spacing:-.015em;tex
 
 /* ---------- sections ---------- */
 .sec{padding-block:clamp(64px,10vh,120px)}
-.sec h2{font:700 clamp(28px,3.5vw,50px)/1.1 var(--display);letter-spacing:-.012em;text-wrap:balance;max-width:20em}
+.sec h2{font:900 clamp(28px,3.5vw,50px)/1.08 var(--display);letter-spacing:-.016em;word-spacing:.04em;text-wrap:balance;max-width:20em}
 .sec .intro{margin-top:18px;color:var(--muted);max-width:34em;font-size:clamp(17px,1.35vw,19.5px)}
 .tinted{background:var(--tint)}
 .two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:start}
@@ -146,7 +145,7 @@ h1{font:700 clamp(33px,3.5vw,49px)/1.1 var(--display);letter-spacing:-.015em;tex
 .slip{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
 .slip th,.slip td{padding:clamp(9px,1.4vh,14px) 0;text-align:left;vertical-align:baseline;font-weight:400}
 .slip tbody td:last-child{text-align:right;white-space:nowrap;padding-left:20px}
-.slip .total th,.slip .total td{font:700 clamp(22px,2.5vw,36px)/1.2 var(--display);padding-top:clamp(18px,3vh,30px)}
+.slip .total th,.slip .total td{font:900 clamp(22px,2.5vw,36px)/1.2 var(--display);letter-spacing:-.012em;padding-top:clamp(18px,3vh,30px)}
 .slip .total td mark{background:var(--amber);color:inherit;padding:0 6px;border-radius:2px}
 .slip .total th span{display:block;margin-top:4px;font:400 clamp(14.5px,1.1vw,16px)/1.4 var(--text);letter-spacing:0;color:var(--muted)}
 .slip .item th,.slip .item td{font-size:clamp(16px,1.2vw,17.5px);border-top:1px solid var(--rule)}
@@ -157,7 +156,7 @@ h1{font:700 clamp(33px,3.5vw,49px)/1.1 var(--display);letter-spacing:-.015em;tex
 /* 3. the jobs, set as a ruled index */
 .jobs{margin-top:clamp(28px,5vh,52px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,5vw,72px);border-top:2px solid var(--ink)}
 .job{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:6px 20px;padding:clamp(20px,3.2vh,32px) 0;border-bottom:1px solid var(--rule)}
-.job h3{font:700 clamp(19px,1.55vw,22px)/1.25 var(--display);text-wrap:balance}
+.job h3{font:700 clamp(19px,1.55vw,22px)/1.25 var(--display);letter-spacing:-.008em;text-wrap:balance}
 .job p{font-size:clamp(16px,1.2vw,17.5px);color:var(--muted)}
 .after{margin-top:26px}
 
@@ -176,8 +175,8 @@ h1{font:700 clamp(33px,3.5vw,49px)/1.1 var(--display);letter-spacing:-.015em;tex
 /* 5. what it will not do */
 .nots{margin-top:clamp(28px,5vh,52px);border-top:2px solid var(--ink)}
 .nots li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(28px,5vw,72px);align-items:start;padding:clamp(20px,3.6vh,36px) 0;border-bottom:1px solid var(--rule)}
-.nots b{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:.5em;align-items:start;font:700 clamp(21px,2.3vw,32px)/1.2 var(--display);text-wrap:balance}
-.nots .mark{width:.66em;height:.66em;margin-top:.27em;color:var(--maroon)}
+.nots b{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:.5em;align-items:start;font:700 clamp(21px,2.3vw,32px)/1.2 var(--display);letter-spacing:-.012em;text-wrap:balance}
+.nots .mark{width:.66em;height:.66em;margin-top:.27em;color:var(--navy)}
 .nots span{color:var(--muted);font-size:clamp(16px,1.25vw,18px);padding-top:.42em;max-width:34em}
 
 /* 6. questions and the founder */
@@ -185,9 +184,9 @@ h1{font:700 clamp(33px,3.5vw,49px)/1.1 var(--display);letter-spacing:-.015em;tex
 .faq details{border-bottom:1px solid var(--rule)}
 .faq summary{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:clamp(56px,7vh,66px);font-size:clamp(16.5px,1.25vw,18px);padding:8px 0;font-weight:700;cursor:pointer;list-style:none}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";flex:none;width:11px;height:11px;border-right:2px solid var(--maroon);border-bottom:2px solid var(--maroon);rotate:45deg;translate:0 -3px;transition:rotate .2s var(--out),translate .2s var(--out)}
+.faq summary::after{content:"";flex:none;width:11px;height:11px;border-right:2px solid var(--navy);border-bottom:2px solid var(--navy);rotate:45deg;translate:0 -3px;transition:rotate .2s var(--out),translate .2s var(--out)}
 .faq details[open] summary::after{rotate:225deg;translate:0 3px}
-.faq summary:hover{color:var(--maroon)}
+.faq summary:hover{color:var(--navy)}
 .faq .a{padding:0 0 18px;color:var(--muted);font-size:16px;max-width:38em}
 .faq .a p+p,.faq .a ul{margin-top:8px}
 .faq .a li{padding-left:16px;position:relative}
@@ -206,14 +205,14 @@ h1{font:700 clamp(33px,3.5vw,49px)/1.1 var(--display);letter-spacing:-.015em;tex
 .js .no-script{display:none}
 
 /* 7. the close, back on the field */
-.end{background:var(--maroon)}
-.close{background:var(--maroon);color:#fff}
+.end{background:var(--navy)}
+.close{background:var(--navy);color:#fff}
 .close .wrap{padding-block:clamp(56px,9vh,112px)}
-.close h2{font:700 clamp(30px,3.6vw,50px)/1.1 var(--display);letter-spacing:-.014em;max-width:16em;text-wrap:balance}
+.close h2{font:900 clamp(30px,3.6vw,50px)/1.08 var(--display);letter-spacing:-.016em;word-spacing:.04em;max-width:16em;text-wrap:balance}
 .close .lede{margin-top:16px}
 
 /* footer, on the field */
-.site-foot{background:var(--maroon);color:var(--rose);border-top:1px solid var(--line-on-maroon);font-size:15px}
+.site-foot{background:var(--navy);color:var(--mist);border-top:1px solid var(--line-on-navy);font-size:15px}
 .site-foot .wrap{padding-block:44px 28px}
 .foot-top{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px}
 .foot-name{display:inline-flex;align-items:center;gap:10px;font:700 19px/1 var(--text);color:#fff;text-decoration:none;min-height:44px}
@@ -226,7 +225,7 @@ h1{font:700 clamp(33px,3.5vw,49px)/1.1 var(--display);letter-spacing:-.015em;tex
 .site-foot li a{display:inline-block;padding:5px 0;overflow-wrap:anywhere}
 .site-foot a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
 .foot-switch a{color:#fff;text-decoration:underline;text-underline-offset:4px}
-.foot-base{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:36px;padding-top:18px;border-top:1px solid var(--line-on-maroon);font-size:13.5px}
+.foot-base{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:36px;padding-top:18px;border-top:1px solid var(--line-on-navy);font-size:13.5px}
 
 /* ---------- one section per screen, where there is room ---------- */
 @media (min-width:1000px) and (min-height:700px){
@@ -241,8 +240,8 @@ h1{font:700 clamp(33px,3.5vw,49px)/1.1 var(--display);letter-spacing:-.015em;tex
   .hero .wrap,.two{grid-template-columns:minmax(0,1fr)}
   .mast-nav{display:none}
   .menu-button{display:inline-flex;align-items:center}
-  .mast-nav.open{display:grid;position:absolute;left:0;right:0;top:76px;z-index:5;gap:0;padding:6px var(--edge) 18px;background:var(--maroon);border-bottom:1px solid var(--line-on-maroon)}
-  .mast-nav.open a{min-height:48px;display:flex;align-items:center;font-size:17px;border-top:1px solid var(--line-on-maroon)}
+  .mast-nav.open{display:grid;position:absolute;left:0;right:0;top:76px;z-index:5;gap:0;padding:6px var(--edge) 18px;background:var(--navy);border-bottom:1px solid var(--line-on-navy)}
+  .mast-nav.open a{min-height:48px;display:flex;align-items:center;font-size:17px;border-top:1px solid var(--line-on-navy)}
   .mast{position:relative}
   .foot-top{grid-template-columns:minmax(0,1fr)}
   .sheet{max-width:640px}
