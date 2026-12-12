@@ -227,6 +227,14 @@ h1{font:900 clamp(32px,3.6vw,52px)/1.05 var(--display);letter-spacing:-.016em;wo
 .foot-switch a{color:#fff;text-decoration:underline;text-underline-offset:4px}
 .foot-base{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:36px;padding-top:18px;border-top:1px solid var(--line-on-navy);font-size:13.5px}
 
+/* ---------- inner pages ---------- */
+.mast-nav a[aria-current]{color:#fff;text-decoration:underline;text-underline-offset:6px}
+.plist li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:baseline;padding:16px 0;border-top:1px solid var(--rule)}
+.plist li:first-child{border-top:0}
+.plist b,.plist .amt{font:700 clamp(17px,1.4vw,19.5px)/1.3 var(--text)}
+.plist .amt{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.plist p{grid-column:1 / -1;font-size:14.5px;line-height:1.5;color:var(--muted)}
+
 /* ---------- one section per screen, where there is room ---------- */
 @media (min-width:1000px) and (min-height:700px){
   .hero{min-height:calc(100svh - 76px);display:grid;align-items:center}
