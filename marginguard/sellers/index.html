@@ -31,40 +31,65 @@ document.documentElement.className='js';
 <meta name="twitter:image:alt" content="MarginGuard for Sellers: a draft invoice checked against its order and shipment before it is sent. 2,200 billed, 2,000 shipped, $24.00 the customer would dispute (an invented example)">
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "SoftwareApplication",
-   "name": "MarginGuard for Sellers",
-   "applicationCategory": "BusinessApplication",
-   "applicationSubCategory": "Invoice checking and claims for suppliers",
-   "operatingSystem": "Web browser",
-   "url": "https://tirthalkothari.com/marginguard/sellers/",
-   "inLanguage": "en",
-   "description": "For suppliers: check each invoice against the customer’s order before it goes out, answer claims with proof, and see the money you’re missing. Early access.",
-   "author": {
-    "@type": "Person",
-    "name": "Tirthal Kothari",
-    "url": "https://tirthalkothari.com/"
-   },
-   "publisher": {
-    "@id": "https://tirthalkothari.com/marginguard/#organization"
-   }
-  },
-  {
-   "@type": "Organization",
-   "@id": "https://tirthalkothari.com/marginguard/#organization",
-   "name": "MarginGuard",
-   "url": "https://tirthalkothari.com/marginguard/",
-   "logo": "https://tirthalkothari.com/marginguard/media/mg-logo-512.png",
-   "email": "margingaurd@gmail.com",
-   "founder": {
-    "@type": "Person",
-    "name": "Tirthal Kothari",
-    "url": "https://tirthalkothari.com/"
-   }
-  }
- ]
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "MarginGuard for Sellers",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Invoice checking and claims for suppliers",
+      "operatingSystem": "Web browser",
+      "url": "https://tirthalkothari.com/marginguard/sellers/",
+      "inLanguage": "en",
+      "description": "For suppliers: check each invoice against the customer’s order before it goes out, answer claims with proof, and see the money you’re missing. Early access.",
+      "author": {
+        "@type": "Person",
+        "name": "Tirthal Kothari",
+        "url": "https://tirthalkothari.com/"
+      },
+      "publisher": {
+        "@id": "https://tirthalkothari.com/marginguard/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Free during early access. Pricing will be announced before anything is charged.",
+        "availability": "https://schema.org/InStock",
+        "url": "https://tirthalkothari.com/marginguard/pricing.html"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://tirthalkothari.com/marginguard/#organization",
+      "name": "MarginGuard",
+      "url": "https://tirthalkothari.com/marginguard/",
+      "logo": "https://tirthalkothari.com/marginguard/media/mg-logo-512.png",
+      "email": "margingaurd@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "name": "Tirthal Kothari",
+        "url": "https://tirthalkothari.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "MarginGuard",
+          "item": "https://tirthalkothari.com/marginguard/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "MarginGuard for Sellers",
+          "item": "https://tirthalkothari.com/marginguard/sellers/"
+        }
+      ]
+    }
+  ]
 }
 </script>
 <meta name="theme-color" content="#152f4b">

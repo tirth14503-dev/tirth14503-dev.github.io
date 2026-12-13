@@ -2,110 +2,82 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://tirthalkothari.com/</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-11-21</lastmod>
   </url>
   <url>
     <loc>https://tirthalkothari.com/marginguard/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://tirthalkothari.com/marginguard/product.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://tirthalkothari.com/marginguard/pricing.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://tirthalkothari.com/marginguard/whats-new.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://tirthalkothari.com/marginguard/sellers/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://tirthalkothari.com/marginguard/vs-recovery-audit/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://tirthalkothari.com/marginguard/vs-ap-software/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://tirthalkothari.com/marginguard/recovery-calculator/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://tirthalkothari.com/marginguard/for/distributors/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://tirthalkothari.com/marginguard/for/manufacturers/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://tirthalkothari.com/marginguard/for/freight/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://tirthalkothari.com/marginguard/security.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://tirthalkothari.com/marginguard/whats-new.html</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://tirthalkothari.com/marginguard/sellers/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://tirthalkothari.com/marginguard/vs-recovery-audit/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://tirthalkothari.com/marginguard/vs-ap-software/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://tirthalkothari.com/marginguard/recovery-calculator/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://tirthalkothari.com/marginguard/for/distributors/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://tirthalkothari.com/marginguard/for/manufacturers/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://tirthalkothari.com/marginguard/for/freight/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://tirthalkothari.com/marginguard/for/bookkeepers/</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://tirthalkothari.com/projects/forecast/</loc>
     <lastmod>2026-11-12</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://tirthalkothari.com/projects/kehe/</loc>
     <lastmod>2026-11-12</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://tirthalkothari.com/projects/automation/</loc>
     <lastmod>2026-11-12</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://tirthalkothari.com/projects/segmentation/</loc>
     <lastmod>2026-11-12</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://tirthalkothari.com/projects/churn/</loc>
     <lastmod>2026-11-12</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://tirthalkothari.com/projects/optimization/</loc>
     <lastmod>2026-11-12</lastmod>
-    <priority>0.7</priority>
   </url>
 </urlset>
