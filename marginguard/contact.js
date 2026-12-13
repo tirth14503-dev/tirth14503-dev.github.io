@@ -1,4 +1,15 @@
 'use strict';
+/* The founder panel is a closed <details>; links to #contact or #contact-panel open it. */
+(() => {
+  const open = () => {
+    if (location.hash !== '#contact' && location.hash !== '#contact-panel') return;
+    const panel = document.getElementById('contact-panel');
+    if (panel && panel.tagName === 'DETAILS') { panel.open = true; panel.scrollIntoView(); }
+  };
+  open();
+  window.addEventListener('hashchange', open);
+})();
+
 (() => {
   const form = document.getElementById('contact-form');
   if (!form) return;

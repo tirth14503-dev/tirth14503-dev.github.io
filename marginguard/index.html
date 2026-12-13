@@ -154,7 +154,7 @@ document.documentElement.className='js';
 <link rel="preload" href="../assets/fonts/lato-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="home4.css?v=1">
 <script src="launch.js?v=4" defer></script>
-<script src="contact.js?v=3" defer></script>
+<script src="contact.js?v=4" defer></script>
 <script src="home4.js?v=1" defer></script>
 </head>
 <body>
@@ -292,6 +292,28 @@ document.documentElement.className='js';
       <div class="faq">
         <details id="contact-panel"><summary>Talk to the founder</summary>
           <p class="no-script">This form needs JavaScript. Without it, please write to <a href="mailto:margingaurd@gmail.com">margingaurd@gmail.com</a>.</p>
+          <p>Tell me about your suppliers and the records you keep. I read every request and reply by email.</p>
+          <form class="contact-form" id="contact-form" data-email="margingaurd@gmail.com" aria-label="Talk to the founder" novalidate>
+        <div class="field-row">
+          <label>Name<input name="name" autocomplete="name" maxlength="120" required></label>
+          <label>Work email<input name="email" type="email" autocomplete="email" maxlength="180" required></label>
+        </div>
+        <div class="field-row">
+          <label>Company<input name="company" autocomplete="organization" maxlength="180" required></label>
+          <label>Your role <span class="optional">(optional)</span><input name="role" autocomplete="organization-title" maxlength="120"></label>
+        </div>
+        <div class="field-row">
+          <label>Team size<select name="team_size"><option value="">Choose…</option><option>1-10</option><option>11-50</option><option>51-200</option><option>201+</option></select></label>
+          <label>Most interested in<select name="topic"><option value="">Choose…</option><option value="invoices">Supplier invoice checks</option><option value="freight">Freight audit</option><option value="inventory">Inventory and planning</option><option value="other">Something else</option></select></label>
+        </div>
+        <label>What would you like to check? <span class="optional">(optional)</span><textarea name="message" rows="4" maxlength="2000"></textarea></label>
+        <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+        <div class="form-foot">
+          <button class="btn" type="submit">Send request</button>
+          <p class="form-note">Used only to reply to you.</p>
+        </div>
+        <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+      </form>
           
         </details>
       </div>
